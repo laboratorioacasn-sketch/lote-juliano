@@ -1,0 +1,8 @@
+PWA Lote Juliano
+
+1. Publicar TODOS los archivos de esta carpeta en un mismo directorio de un servidor HTTPS (por ejemplo GitHub Pages o hosting corporativo).
+2. Abrir la URL HTTPS en Chrome para Android.
+3. En el menu de Chrome, elegir Instalar aplicacion o Agregar a pantalla principal.
+4. Abrir una vez con internet para almacenar los archivos; despues funciona sin conexion.
+
+Abrir index.html como archivo local no habilita instalacion PWA ni service worker.
